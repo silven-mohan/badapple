@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Extract video frames sized to EXACTLY fill the current terminal (1 pixel = 1 char cell).
-# Usage: ./1_extract_frames.sh input.mp4 [fps]
+# Usage: ./script.sh input.mp4 [fps]
 
 set -euo pipefail
 
